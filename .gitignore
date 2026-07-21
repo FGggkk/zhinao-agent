@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Personal runtime data
+workspace/runtime/
+workspace/private/
+data/
+memory/
+logs/
+downloads/
+backups/
+browser-profile/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+dist/
+coverage/
+
+# IDE and system
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
